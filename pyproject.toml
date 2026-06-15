@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-tool-loop"
+version = "0.1.0"
+description = "A minimal, model-agnostic tool-use agent loop."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sivu Sam" }]
+keywords = ["agent", "tool-use", "function-calling", "anthropic", "claude", "llm"]
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic>=0.40"]
+
+[tool.setuptools.packages.find]
+include = ["agent_tool_loop*"]
